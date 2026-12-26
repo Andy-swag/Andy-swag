@@ -1,39 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Andy — AI Infrastructure, LLM Inference and Agent Systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-label="Tianxiao Cai — AI Infrastructure, LLM Inference, Agent Systems">
 <defs>
-  <linearGradient id="bg"><stop stop-color="#081223"/><stop offset="1" stop-color="#112e42"/></linearGradient>
-  <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#205c7b"/><stop offset="1" stop-color="#0e203d"/></linearGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#93dbe9" opacity=".15"/></pattern>
-  <g id="chip" stroke-linejoin="round">
-    <path d="M-110 0v12L0 68l110-56V0" fill="#071729"/>
-    <path d="M-110 0L0-56 110 0 0 56Z" fill="url(#surface)"/>
-    <path d="M-95 14l24 12m5 2 5 3m5 2 5 3" stroke-width="3"/>
-    <path d="M10 56l88-45" opacity=".5"/>
-  </g>
+  <linearGradient id="sky" x2="1" y2=".3">
+    <stop stop-color="#9dcaff"/><stop offset=".28" stop-color="#e1eaff"/><stop offset=".52" stop-color="#faf8ff"/><stop offset=".78" stop-color="#ffdeec"/><stop offset="1" stop-color="#ffb596"/>
+  </linearGradient>
+  <linearGradient id="silk" x2=".9" y2=".35">
+    <stop stop-color="#3583f6"/><stop offset=".23" stop-color="#9dbfff"/><stop offset=".47" stop-color="#f9f8ff"/><stop offset=".72" stop-color="#c9a6fc"/><stop offset="1" stop-color="#fc7e97"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".1" y2="1">
+    <stop stop-color="#fff" stop-opacity=".92"/><stop offset=".46" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#8365ff" stop-opacity=".44"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1080" height="300" rx="26"/></clipPath>
   <style>
-    .stream {stroke-dasharray:18 245;animation:flow 4s linear infinite}
-    @keyframes flow {to{stroke-dashoffset:-263}}
-    @media(prefers-reduced-motion:reduce){.stream{animation:none}}
+    .name{font:700 92px -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-2px}
+    .line{font:28px Menlo,Consolas,monospace;animation:show 12s linear infinite both}
+    .words{transform-box:fill-box;animation:type 12s steps(17,end) infinite both}
+    .cursor{animation:move 12s steps(17,end) infinite both}
+    .second,.second *{animation-delay:4s;animation-timing-function:steps(13,end)}
+    .third,.third *{animation-delay:8s;animation-timing-function:steps(13,end)}
+    .line.second,.line.third{animation-timing-function:linear}
+    @keyframes show{0%{opacity:0}0.01%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+    @keyframes type{0%,32%,100%{clip-path:inset(0 100% 0 0)}12%,28%{clip-path:inset(0 0 0 0)}}
+    @keyframes move{0%,32%,100%{transform:translateX(0)}12%,28%{transform:translateX(var(--w))}}
+    @media(prefers-reduced-motion:reduce){.line,.words{animation:none}.second,.third,.cursor{display:none}}
   </style>
 </defs>
-<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-<rect width="1000" height="260" rx="18" fill="url(#dots)"/>
-<g fill="none" stroke="#4cdcd0" stroke-width="1.6">
-  <path id="routes" d="M542 43h58l94 48M574 130h109M530 224h65l105-53M841 92l96-49h63M850 130h150M842 172l103 52h55" opacity=".45"/>
-  <path class="stream" stroke="#7ffff0" stroke-width="3" d="M542 43h58l94 48M574 130h109M530 224h65l105-53M841 92l96-49h63M850 130h150M842 172l103 52h55"/>
-  <g fill="#80ffee"><circle cx="542" cy="43" r="3"/><circle cx="574" cy="130" r="3"/><circle cx="530" cy="224" r="3"/></g>
+<g clip-path="url(#frame)">
+  <rect width="1080" height="300" fill="url(#sky)"/>
+  <path d="M-50 24C161 44 127 348 576 276S938 55 1120 24V330H-50Z" fill="url(#silk)"/>
+  <path d="M-40 61C192 95 194 365 585 273S936 159 1110 44V310H-40Z" fill="url(#glass)" stroke="#ffffffaa"/>
+  <path d="M-40 172C255 130 316 393 723 255S941 208 1130 153V322H-40Z" fill="url(#glass)" stroke="#ffffffad"/>
+  <path d="M-35 160Q122 -34 443 -20H-35Z" fill="url(#glass)" opacity=".65"/>
+  <path d="M694 -26Q922 99 1110 39V-26Z" fill="url(#glass)" opacity=".7"/>
 </g>
-<g transform="translate(770 124)" stroke-width="2">
-  <use href="#chip" y="42" stroke="#628cfa"/>
-  <use href="#chip" stroke="#36bcf2"/>
-  <use href="#chip" y="-42" stroke="#66f5d9"/>
-  <g transform="matrix(1 .51 -1 .51 0 -42)" fill="#63f4d6">
-    <path d="M-32-32h28v28h-28zM4-32h28v28H4zM-32 4h28v28h-28z"/>
-    <rect x="4" y="4" width="28" height="28" fill="#ffbd70"/>
+<text x="538" y="150" text-anchor="middle" class="name" fill="#171724">Tianxiao Cai</text>
+<g fill="#34344c">
+  <g transform="translate(395.5 209)" class="line first" style="--w:289px">
+    <text class="words" textLength="289" lengthAdjust="spacingAndGlyphs">AI Infrastructure</text>
+    <rect class="cursor" x="2" y="-24" width="3" height="30" rx="1.5" fill="#6355ef"/>
   </g>
-</g>
-<g font-family="Arial,Helvetica,sans-serif">
-  <text x="52" y="60" fill="#68f5da" font-size="17" font-weight="bold" letter-spacing="4">AI INFRASTRUCTURE</text>
-  <text x="46" y="153" fill="#f3fbff" font-size="98" font-weight="bold" letter-spacing="-4">Andy<tspan fill="#ffbd70">.</tspan></text>
-  <text x="51" y="211" fill="#c0deee" font-size="25">LLM Inference<tspan fill="#68f5da">  /  </tspan>Agent Systems</text>
-</g>
-</svg>
+  <g transform="translate(429.5 209)" class="line second" style="--w:221px">
+    <text class="words" textLength="221" lengthAdjust="spacingAndGlyphs">LLM Inference</text>
+    <rect class="cursor" x="2" y="-24" width="3" height="30" rx="1.5" fill="#6355ef"/>
+  </g>
+  <g transform="translate(429.5 209)" class="line third" style="--w:221px">
+    <text class="words" textLength="221" lengthAdjust="spacingAndGlyphs">Agent Systems</text>
+    <rect class="cursor" x="2" y="-24" width="3" height="30" rx="1.5" fill="#6355ef"/>
+  </g>
+</g></svg>

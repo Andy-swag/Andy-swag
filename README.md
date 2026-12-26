@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/andy.svg" alt="Andy — AI Infrastructure · LLM Inference · Agent Systems">
+<img width="100%" src="./assets/andy.svg" alt="Tianxiao Cai — AI Infrastructure · LLM Inference · Agent Systems">
 
 I build tools for running coding agents across machines. On the inference side, I work on how models share KV cache pages, move data between GPUs, and batch requests efficiently.
 
